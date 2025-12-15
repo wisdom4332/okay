@@ -1,0 +1,49 @@
+.hero-section {
+    place-content: center;
+}
+
+.col-md-6 img {
+    height: 600px;
+}
+
+.img-box {
+    height: 60px;
+    width: 120px;
+    border-radius: 50%;
+    border: thin solid;
+    overflow: hidden;
+}
+
+img {
+    height: 100%;
+    width: 100%;
+    /* border-radius: 50%; */
+    border: thin solid;
+    object-fit: cover;
+}
+.img-box2{
+    height: 60px;
+    width: 120px;
+    border-radius: 50%;
+    border: thin solid;
+    overflow: hidden;
+}
+.img{
+    height: 100%;
+    width: 100%;
+    border: thin solid;
+    object-fit: cover;
+}
+.image-side img{
+    border-radius: 10px;
+    width: 425px;
+    object-fit: cover;
+    height: 420px;
+}
+.btn{
+    border-radius: 5px;
+    background-color: white;
+}
+.icon{
+    border-radius: 5px;
+}
